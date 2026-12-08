@@ -1,122 +1,122 @@
 {
-  "generatedAt": "2026-12-07T19:11:01.614Z",
+  "generatedAt": "2026-12-08T18:16:13.760Z",
   "source": "github-actions-price-cache",
   "quotes": {
     "BIST:ESCOM": {
       "symbol": "ESCOM",
       "market": "BIST",
-      "price": 2.88,
+      "price": 2.97,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:00.829Z"
+      "updatedAt": "2026-12-08T18:16:13.275Z"
     },
     "BIST:ISGSY": {
       "symbol": "ISGSY",
       "market": "BIST",
-      "price": 10.61,
+      "price": 10.63,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.020Z"
+      "updatedAt": "2026-12-08T18:16:13.334Z"
     },
     "BIST:THYAO": {
       "symbol": "THYAO",
       "market": "BIST",
-      "price": 310.5,
+      "price": 309.75,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:10:59.973Z"
+      "updatedAt": "2026-12-08T18:16:12.859Z"
     },
     "BIST:BIMAS": {
       "symbol": "BIMAS",
       "market": "BIST",
-      "price": 365.75,
+      "price": 372.25,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:00.229Z"
+      "updatedAt": "2026-12-08T18:16:12.949Z"
     },
     "BIST:KCHOL": {
       "symbol": "KCHOL",
       "market": "BIST",
-      "price": 184.2,
+      "price": 181.8,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:00.344Z"
+      "updatedAt": "2026-12-08T18:16:13.027Z"
     },
     "BIST:ASELS": {
       "symbol": "ASELS",
       "market": "BIST",
-      "price": 333.75,
+      "price": 331.75,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:00.573Z"
+      "updatedAt": "2026-12-08T18:16:13.131Z"
     },
     "BIST:TUPRS": {
       "symbol": "TUPRS",
       "market": "BIST",
-      "price": 332.5,
+      "price": 330,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:00.724Z"
+      "updatedAt": "2026-12-08T18:16:13.218Z"
     },
     "US:AAPL": {
       "symbol": "AAPL",
       "market": "US",
-      "price": 347.93,
+      "price": 352.37,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.054Z"
+      "updatedAt": "2026-12-08T18:16:13.420Z"
     },
     "US:NVDA": {
       "symbol": "NVDA",
       "market": "US",
-      "price": 129.885,
+      "price": 130.949,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.186Z"
+      "updatedAt": "2026-12-08T18:16:13.453Z"
     },
     "US:MSFT": {
       "symbol": "MSFT",
       "market": "US",
-      "price": 452.29,
+      "price": 472.5,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.298Z"
+      "updatedAt": "2026-12-08T18:16:13.548Z"
     },
     "US:VOO": {
       "symbol": "VOO",
       "market": "US",
-      "price": 662.44,
+      "price": 665.23,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.399Z"
+      "updatedAt": "2026-12-08T18:16:13.618Z"
     },
     "US:QQQM": {
       "symbol": "QQQM",
       "market": "US",
-      "price": 265.025,
+      "price": 267.33,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.511Z"
+      "updatedAt": "2026-12-08T18:16:13.704Z"
     }
   },
   "fx": {
     "USDTRY": {
-      "rate": 51.0054,
+      "rate": 51.0426,
       "source": "live",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-07T19:11:01.614Z"
+      "updatedAt": "2026-12-08T18:16:13.760Z"
     }
   }
 }
