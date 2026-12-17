@@ -1,122 +1,122 @@
 {
-  "generatedAt": "2026-12-16T17:09:48.413Z",
+  "generatedAt": "2026-12-17T12:57:19.395Z",
   "source": "github-actions-price-cache",
   "quotes": {
     "BIST:ESCOM": {
       "symbol": "ESCOM",
       "market": "BIST",
-      "price": 2.96,
+      "price": 2.99,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:47.955Z"
+      "updatedAt": "2026-12-17T12:57:19.068Z"
     },
     "BIST:ISGSY": {
       "symbol": "ISGSY",
       "market": "BIST",
-      "price": 10.26,
+      "price": 10.32,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.017Z"
+      "updatedAt": "2026-12-17T12:57:19.112Z"
     },
     "BIST:THYAO": {
       "symbol": "THYAO",
       "market": "BIST",
-      "price": 327.75,
+      "price": 332,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:47.565Z"
+      "updatedAt": "2026-12-17T12:57:18.808Z"
     },
     "BIST:BIMAS": {
       "symbol": "BIMAS",
       "market": "BIST",
-      "price": 382.75,
+      "price": 393.5,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:47.643Z"
+      "updatedAt": "2026-12-17T12:57:18.875Z"
     },
     "BIST:KCHOL": {
       "symbol": "KCHOL",
       "market": "BIST",
-      "price": 178.1,
+      "price": 182.3,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:47.724Z"
+      "updatedAt": "2026-12-17T12:57:18.925Z"
     },
     "BIST:ASELS": {
       "symbol": "ASELS",
       "market": "BIST",
-      "price": 340.25,
+      "price": 344,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:47.809Z"
+      "updatedAt": "2026-12-17T12:57:18.976Z"
     },
     "BIST:TUPRS": {
       "symbol": "TUPRS",
       "market": "BIST",
-      "price": 324.75,
+      "price": 337,
       "currency": "TRY",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:47.906Z"
+      "updatedAt": "2026-12-17T12:57:19.027Z"
     },
     "US:AAPL": {
       "symbol": "AAPL",
       "market": "US",
-      "price": 324.42,
+      "price": 326.57,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.042Z"
+      "updatedAt": "2026-12-17T12:57:19.180Z"
     },
     "US:NVDA": {
       "symbol": "NVDA",
       "market": "US",
-      "price": 119.87,
+      "price": 123.28,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.133Z"
+      "updatedAt": "2026-12-17T12:57:19.226Z"
     },
     "US:MSFT": {
       "symbol": "MSFT",
       "market": "US",
-      "price": 423.91,
+      "price": 422.29,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.207Z"
+      "updatedAt": "2026-12-17T12:57:19.274Z"
     },
     "US:VOO": {
       "symbol": "VOO",
       "market": "US",
-      "price": 636.44,
+      "price": 639.83,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.269Z"
+      "updatedAt": "2026-12-17T12:57:19.319Z"
     },
     "US:QQQM": {
       "symbol": "QQQM",
       "market": "US",
-      "price": 260.69,
+      "price": 263.01,
       "currency": "USD",
       "source": "cache",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.364Z"
+      "updatedAt": "2026-12-17T12:57:19.358Z"
     }
   },
   "fx": {
     "USDTRY": {
-      "rate": 51.2724,
+      "rate": 51.303,
       "source": "live",
       "provider": "Yahoo Finance",
-      "updatedAt": "2026-12-16T17:09:48.413Z"
+      "updatedAt": "2026-12-17T12:57:19.395Z"
     }
   }
 }
